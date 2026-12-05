@@ -1,7 +1,7 @@
 [
   {
     "slug": "Caotun-Boyz-Dream-Worker",
-    "titleZh": "草屯囝仔 - 大城市小希望 Dream Worker《做工的人 電影版》片頭曲",
+    "titleZh": "草屯囝仔 - 大城市小希望 ",
     "categories": [
       "mv"
     ],
@@ -13,7 +13,8 @@
     "links": [
       {
         "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=kOdNqn_zO8c"
+        "url": "https://www.youtube.com/watch?v=kOdNqn_zO8c",
+        "label": "《做工的人 電影版》片頭曲"
       }
     ]
   },
